@@ -1,0 +1,15 @@
+.cont-texto {
+    background-color: rebeccapurple;
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    padding: 5%;
+    border-radius: 15px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    margin: 10px;
+}
+.cont-texto :hover {
+background-color: blueviolet;
+
+}

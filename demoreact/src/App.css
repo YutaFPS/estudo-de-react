@@ -1,0 +1,19 @@
+.cont-app {
+  background-color: rgb(161, 144, 238);
+  min-height: 100vh;
+
+
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.imgs {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  border-radius: 15px;
+  box-shadow: 0 0 10px #27102ce7;
+}
