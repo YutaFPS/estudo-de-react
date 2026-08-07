@@ -1,3 +1,4 @@
+
 import './App.css'
 import Texto from './components/Texto'
 import Titulo from './components/Titulo'
@@ -8,9 +9,16 @@ function App() {
     <div className='cont-app'>
       <Titulo />
       <Texto />
-      <img src="./00000175-p.webp" class="imgs" />
-      <h1>Dia dos Namorados</h1>
-      <p> Feliz Dia dos Namorados! </p>
+      
+      <img className='imagens-gerais' src="./amordenerd.jpg" alt="" />
+      <h2>Leon e Nilce melhor casal</h2>
+      <ol>
+        <li>Você é legal</li>
+        <li>Divertida/o</li>
+        <li>Inteligente</li>
+        <li>Simpática/o</li>
+        <li>Sarcástica/o</li>
+      </ol>
     </div>
   )
 }

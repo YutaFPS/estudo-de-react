@@ -1,10 +1,7 @@
-.Titulo {
+.titulos {
     background-color: rebeccapurple;
-    color: white;
     font-family: 'Courier New', Courier, monospace;
+    color: #fff;
     padding: 10px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    width: 100%;
+    border-radius: 0 0 10px 10px;
 }

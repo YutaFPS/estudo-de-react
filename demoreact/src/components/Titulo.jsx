@@ -1,7 +1,9 @@
 import './Titulo.css'
-function Titulo(){
+function Titulo() {
     return (
-            <h1 className="Titulo">❤️❤️❤️❤️❤️❤️❤️❤️Dia dos Namorados💕</h1>
+        <h1 className="titulos">Renamorados ❤️💕😍</h1>
     )
 }
+
+
 export default Titulo;
