@@ -1,0 +1,37 @@
+.GeradorDeSenhas{
+    background-color: rgb(158, 68, 241);
+    border-radius: 15px;
+    margin: 20px;
+    height: 70%;
+    padding: 10px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+.GeradorDeSenhas button{
+    background-color: rgb(86, 0, 224);
+    box-sizing: border-box;
+    color: white;
+    height: 35px;
+    width:150px;
+    border: none;
+    border-radius: 5px;
+    font-family: Gei;
+}
+
+.GeradorDeSenhas button:hover{
+transform: scale(1.02);
+transition: 0.03;
+}
+
+.GeradorDeSenhas button:active{
+    background-color: rgb(47, 2, 90);
+}
+
+.senha{
+    font-size: 200px;
+    color: rgb(227, 255, 255);
+}

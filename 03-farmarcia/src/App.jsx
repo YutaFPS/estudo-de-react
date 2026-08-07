@@ -5,12 +5,19 @@ import heroImg from './assets/hero.png'
 import './App.css'
 import Cabecalho from '../Components/Cabecalho'
 import Convite from '../Components/Convite'
+import GeradorDeSenhas from '../Components/GeradorDeSenhas'
 
 function App() {
   const [count, setCount] = useState(0)
 
   return (
-    <Cabecalho />
+    <div className="cont-app">
+      <Cabecalho />
+      <Convite />
+      <GeradorDeSenhas />
+      
+    </div>
+    
     
   )
 }
